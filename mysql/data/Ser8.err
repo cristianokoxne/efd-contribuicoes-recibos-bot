@@ -1,0 +1,49 @@
+InnoDB: The first specified data file .\ibdata1 did not exist:
+InnoDB: a new database to be created!
+260407 21:05:25  InnoDB: Setting file .\ibdata1 size to 10 MB
+InnoDB: Database physically writes the file full: wait...
+260407 21:05:25  InnoDB: Log file .\ib_logfile0 did not exist: new to be created
+InnoDB: Setting log file .\ib_logfile0 size to 5 MB
+InnoDB: Database physically writes the file full: wait...
+260407 21:05:25  InnoDB: Log file .\ib_logfile1 did not exist: new to be created
+InnoDB: Setting log file .\ib_logfile1 size to 5 MB
+InnoDB: Database physically writes the file full: wait...
+InnoDB: Doublewrite buffer not found: creating new
+InnoDB: Doublewrite buffer created
+InnoDB: Creating foreign key constraint system tables
+InnoDB: Foreign key constraint system tables created
+260407 21:05:25  InnoDB: Started; log sequence number 0 0
+260407 21:05:25 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.0.51b-community-nt'  socket: ''  port: 3338  MySQL Community Edition (GPL)
+260407 21:15:00 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+260407 21:15:02  InnoDB: Operating system error number 32 in a file operation.
+InnoDB: The error means that another program is using InnoDB's files.
+InnoDB: This might be a backup or antivirus software or another instance
+InnoDB: of MySQL. Please close it to get rid of this error.
+260407 21:15:01  InnoDB: Starting shutdown...
+260407 21:15:04  InnoDB: Shutdown completed; log sequence number 0 43655
+260407 21:15:04 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Shutdown complete
+
+260407 21:15:12  InnoDB: Started; log sequence number 0 43655
+260407 21:15:12 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.0.51b-community-nt'  socket: ''  port: 3338  MySQL Community Edition (GPL)
+260407 21:17:29 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+260407 21:17:30  InnoDB: Operating system error number 32 in a file operation.
+InnoDB: The error means that another program is using InnoDB's files.
+InnoDB: This might be a backup or antivirus software or another instance
+InnoDB: of MySQL. Please close it to get rid of this error.
+260407 21:17:30  InnoDB: Starting shutdown...
+260407 21:17:32  InnoDB: Shutdown completed; log sequence number 0 43665
+260407 21:17:32 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Shutdown complete
+
+260407 21:17:40  InnoDB: Started; log sequence number 0 43665
+260407 21:17:40 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.0.51b-community-nt'  socket: ''  port: 3338  MySQL Community Edition (GPL)
+260407 21:18:49 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+260407 21:18:50  InnoDB: Starting shutdown...
+260407 21:18:51  InnoDB: Shutdown completed; log sequence number 0 43675
+260407 21:18:51 [Note] C:\Users\crist\jobs\ajuda amanda\automate\EFDPisCofins\mysql\bin\mysqld-nt.exe: Shutdown complete
+

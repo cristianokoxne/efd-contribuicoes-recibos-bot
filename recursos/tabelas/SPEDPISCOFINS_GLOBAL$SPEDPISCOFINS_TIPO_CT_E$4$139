@@ -1,0 +1,13 @@
+versão=4 TP_CT-e, DESC_TP_CT, DT_INI, DT_FIM
+0|CT-e Normal|01012009|31122017
+1|CT-e de Complemento de Valores|01012009|
+2|CT-e emitido em hipótese de anulação de débito|01012009|31122024
+3|CTE substituto do CT-e anulado|01012009|31122017
+0|CT-e ou BP-e Normal|01012018|
+3|CTE substituto do CT-e anulado ou BP-e substituição|01012018|30092024
+3|CT-e substituição ou BP-e substituição|01102024|
+4|BP-e TM (Transporte Metropolitano)|01092022|30092024
+4|BP-e TM (transporte metropolitano) ou CT-e simplificado|01102024|01102024
+4|BP-e TM (Transporte Metropolitano)|02102024|
+5|CT-e simplificado|02102024|
+6|Substituição CT-e simplificado|01102024|

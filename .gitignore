@@ -1,0 +1,50 @@
+# Security and local secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.kdbx
+*.ovpn
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.ppk
+
+# Local app config (machine-specific paths)
+config.json
+dist/**/config.json
+
+# Generated receipts and local outputs (may contain sensitive company data)
+recibos/
+*.pdf
+recibos gerados - */
+recibos gerados - *.txt
+
+# Python cache and virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+*.spec.bak
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
